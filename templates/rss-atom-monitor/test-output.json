@@ -1,0 +1,51 @@
+{
+  "testedAt": "2026-12-12T12:56:46.849Z",
+  "n8nVersion": "3.5.6 (self-hosted, Docker)",
+  "apifyRun": {
+    "id": "OekB2phQs2OUX8UfY",
+    "status": "SUCCEEDED",
+    "runTimeSecs": 3.57,
+    "chargedEventCounts": {
+      "item-result": 5,
+      "feed-checked": 1
+    },
+    "platformUsageUsd": 0.00033
+  },
+  "trigger": "n8n execute (CLI), manual trigger added in parallel with Schedule for the test only",
+  "n8nExecution": {
+    "status": "success",
+    "error": null,
+    "itemsPerNode": {
+      "Manual test trigger": [
+        1
+      ],
+      "Settings": [
+        1
+      ],
+      "Run Apify Actor": [
+        5
+      ],
+      "Pick columns": [
+        5
+      ],
+      "Append to Google Sheets": [
+        5
+      ]
+    }
+  },
+  "destinationTest": "Destination node replaced by an HTTP Request to a local receiver for the test; the delivered workflow keeps the original node.",
+  "receivedByDestination": {
+    "receivedAt": "2026-12-12T12:56:51Z",
+    "path": "/rss-atom-monitor",
+    "body": {
+      "destination": "Append to Google Sheets",
+      "item": {
+        "published": "2026-11-03T00:00:00.000Z",
+        "feed": "Rust Blog",
+        "title": "Announcing rustup 1.29.3",
+        "link": "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
+        "summary": "The rustup team has published a new point release of rustup, 1.29.3. Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.3 This new patch release has fixed some minor regressions over the…"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "testedAt": "2026-12-12T12:55:56.097Z",
+  "n8nVersion": "3.5.6 (self-hosted, Docker)",
+  "apifyRun": {
+    "id": "mbbd0SsjCufcTarzv",
+    "status": "SUCCEEDED",
+    "runTimeSecs": 3.769,
+    "chargedEventCounts": {
+      "item-result": 10,
+      "source-checked": 2
+    },
+    "platformUsageUsd": 0.00041
+  },
+  "trigger": "n8n execute (CLI), manual trigger added in parallel with Schedule for the test only",
+  "n8nExecution": {
+    "status": "success",
+    "error": null,
+    "itemsPerNode": {
+      "Manual test trigger": [
+        1
+      ],
+      "Settings": [
+        1
+      ],
+      "Run Apify Actor": [
+        10
+      ],
+      "Format Slack message": [
+        1
+      ],
+      "Post to Slack": [
+        1
+      ]
+    }
+  },
+  "destinationTest": "Destination node replaced by an HTTP Request to a local receiver for the test; the delivered workflow keeps the original node.",
+  "receivedByDestination": {
+    "receivedAt": "2026-12-12T12:56:00Z",
+    "path": "/hacker-news-watch",
+    "body": {
+      "destination": "Post to Slack",
+      "item": {
+        "text": "*10 new Hacker News stories*\n• <https://github.com/leetheguy/purple_flow|Show HN: Purple Flow – AI-first n8n alternative, 10k+ workflows on 512MB> · 5 pts · <https://news.ycombinator.com/item?id=50560170|4 comments>\n• <https://github.com/ankurCES/Mahout|Show HN: Android-on-Device Harness – N8N Meets Tasker Meets AI> · 6 pts · <https://news.ycombinator.com/item?id=49879515|0 comments>\n• <https://news.ycombinator.com/item?id=49763466|Ask HN: Remember N8n? Anyone?> · 15 pts · <https://news.ycombinator.com/item?id=49763466|10 comments>\n• <https://buttjer.net/writing/free-your-code-nodes/|N8n Code nodes as files: TypeScript, shared modules and NPM, bundled on push> · 6 pts · <https://news.ycombinator.com/item?id=49387636|0 comments>\n• <https://veerhost.com/how-to-self-host-n8n-on-a-vps/|How to Self-Host n8n on a VPS in 2026> · 6 pts · <https://news.ycombinator.com/item?id=49265529|0 comments>\n• <https://status.apify.com/incidents/sxd1dj5j6749|Apify Security Incident> · 98 pts · <https://news.ycombinator.com/item?id=50486258|15 comments>\n• <https://status.apify.com/incidents/sxd1dj5j6749|Apify Security Incident> · 11 pts · <https://news.ycombinator.com/item?id=50472323|0 comments>\n• <https://status.apify.com|Apify Security Breach> · 25 pts · <https://news.ycombinator.com/item?id=50469719|8 comments>\n• <https://blog.apify.com/llm-grounding-with-live-data/|AI agents hallucinate prices: LLM grounding with live data> · 15 pts · <https://news.ycombinator.com/item?id=50350302|0 comments>\n• <https://blog.apify.com/google-custom-search-api-alternative/|Google Custom Search API is shutting down: migration guide and alternatives> · 15 pts · <https://news.ycombinator.com/item?id=50300926|0 comments>",
+        "count": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "testedAt": "2026-12-12T13:00:04.386Z",
+  "n8nVersion": "3.5.6 (self-hosted, Docker)",
+  "apifyRun": {
+    "id": "TR4oPUs8RhOKabUdG",
+    "status": "SUCCEEDED",
+    "runTimeSecs": 21.82,
+    "chargedEventCounts": {
+      "page-scanned": 5,
+      "link-checked": 10
+    },
+    "platformUsageUsd": 0.00047
+  },
+  "trigger": "n8n execute (CLI), manual trigger added in parallel with Schedule for the test only",
+  "n8nExecution": {
+    "status": "success",
+    "error": null,
+    "itemsPerNode": {
+      "Manual test trigger": [
+        1
+      ],
+      "Settings": [
+        1
+      ],
+      "Run Apify Actor": [
+        1
+      ],
+      "Build HTML report": [
+        1
+      ],
+      "Send report": [
+        1
+      ]
+    }
+  },
+  "destinationTest": "Destination node replaced by an HTTP Request to a local receiver for the test; the delivered workflow keeps the original node.",
+  "receivedByDestination": {
+    "receivedAt": "2026-12-12T13:00:26Z",
+    "path": "/broken-links-checker",
+    "body": {
+      "destination": "Send report",
+      "item": {
+        "subject": "1 broken link(s) on https://www.sitemaps.org/",
+        "html": "<p>1 broken link(s) on https://www.sitemaps.org/</p><table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse\"><tr><th>Broken link</th><th>Status</th><th>Found on</th></tr><tr><td>https://www.sitemaps.org/this-page-does-not-exist</td><td>404</td><td></td></tr></table>",
+        "count": 1
+      }
+    }
+  }
+}

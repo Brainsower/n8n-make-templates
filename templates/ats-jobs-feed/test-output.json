@@ -1,0 +1,47 @@
+{
+  "testedAt": "2026-12-12T12:57:00.127Z",
+  "n8nVersion": "3.5.6 (self-hosted, Docker)",
+  "apifyRun": {
+    "id": "hen1s2qmPXGvV4b3E",
+    "status": "SUCCEEDED",
+    "runTimeSecs": 3.264,
+    "chargedEventCounts": {
+      "job-result": 3
+    },
+    "platformUsageUsd": 0.00031
+  },
+  "trigger": "n8n execute (CLI), manual trigger added in parallel with Schedule for the test only",
+  "n8nExecution": {
+    "status": "success",
+    "error": null,
+    "itemsPerNode": {
+      "Manual test trigger": [
+        1
+      ],
+      "Settings": [
+        1
+      ],
+      "Run Apify Actor": [
+        3
+      ],
+      "Format Slack message": [
+        1
+      ],
+      "Post to Slack": [
+        1
+      ]
+    }
+  },
+  "destinationTest": "Destination node replaced by an HTTP Request to a local receiver for the test; the delivered workflow keeps the original node.",
+  "receivedByDestination": {
+    "receivedAt": "2026-12-12T12:57:03Z",
+    "path": "/ats-jobs-feed",
+    "body": {
+      "destination": "Post to Slack",
+      "item": {
+        "text": "*3 new job posting(s)*\n• <https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245|Software Engineer, Security, Cloud> · ramp · New York, NY (HQ)\n• <https://jobs.ashbyhq.com/ramp/7c26780b-7923-42d5-8111-9825ff996966|Software Engineer, Security, Product> · ramp · New York, NY (HQ)\n• <https://jobs.ashbyhq.com/ramp/95f450a1-0d38-4d58-9aac-9d7e655adc36|Software Engineer, Security, Privacy> · ramp · New York, NY (HQ)",
+        "count": 3
+      }
+    }
+  }
+}
