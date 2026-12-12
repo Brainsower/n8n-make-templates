@@ -1,0 +1,56 @@
+{
+  "testedAt": "2026-12-12T14:25:56.301Z",
+  "n8nVersion": "3.5.6",
+  "trigger": "manual trigger",
+  "destinationReplacedBy": "local HTTP receiver (no test account for the destination); the delivered JSON keeps the original node",
+  "apifyRun": {
+    "id": "lUalJeWNvfRxVzsTY",
+    "status": "SUCCEEDED",
+    "runTimeSecs": 3.619,
+    "datasetItems": 3,
+    "platformUsageUsd": 0.00022,
+    "expectedEvents": {
+      "site-analyzed": 3
+    },
+    "eventCostAtListPricesUsd": 0.0045
+  },
+  "testSummary": "3 site-analyzed = $0.0045 in events at list prices, 3.6 s on Apify",
+  "received": [
+    {
+      "destination": "Update rows",
+      "item": {
+        "domain": "vuejs.org",
+        "technologies": "Content Security Policy, Fathom, HSTS, Netlify, OpenGraph, Vue.js",
+        "cms": "",
+        "ecommerce": "",
+        "analytics": "Fathom",
+        "techCheckedAt": "2026-12-12T14:25:55.575Z"
+      },
+      "file": null
+    },
+    {
+      "destination": "Update rows",
+      "item": {
+        "domain": "nextjs.org",
+        "technologies": "Content Security Policy, HSTS, Next.js, Node.js, OpenGraph, React, Schema.org JSON-LD, Vercel",
+        "cms": "",
+        "ecommerce": "",
+        "analytics": "",
+        "techCheckedAt": "2026-12-12T14:25:55.598Z"
+      },
+      "file": null
+    },
+    {
+      "destination": "Update rows",
+      "item": {
+        "domain": "https://www.allbirds.com/",
+        "technologies": "Cloudflare, Content Security Policy, Google Tag Manager, HSTS, HTTP/3, Microsoft Clarity, OpenGraph, Shopify",
+        "cms": "",
+        "ecommerce": "Shopify",
+        "analytics": "Microsoft Clarity, Google Tag Manager",
+        "techCheckedAt": "2026-12-12T14:25:56.093Z"
+      },
+      "file": null
+    }
+  ]
+}

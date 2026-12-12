@@ -1,0 +1,35 @@
+{
+  "testedAt": "2026-12-12T14:26:13.286Z",
+  "n8nVersion": "3.5.6",
+  "trigger": "manual test trigger (in parallel with Schedule)",
+  "destinationReplacedBy": "local HTTP receiver (no test account for the destination); the delivered JSON keeps the original node",
+  "apifyRun": {
+    "id": "yKEplyh4oR9RUbjNb",
+    "status": "SUCCEEDED",
+    "runTimeSecs": 6.392,
+    "datasetItems": 1,
+    "platformUsageUsd": 0.00059,
+    "expectedEvents": {
+      "fullpage-capture": 1
+    },
+    "eventCostAtListPricesUsd": 0.004
+  },
+  "testSummary": "1 fullpage-capture = $0.004 in events at list prices, 6.4 s on Apify",
+  "received": [
+    {
+      "destination": "Upload to Google Drive",
+      "item": {
+        "page": "https://www.python.org/",
+        "title": "Welcome to Python.org",
+        "format": "fullPage",
+        "fileUrl": "https://api.apify.com/v2/key-value-stores/uyUIsbMmF7IZDF3nZ/records/www-python-org-1ab11d99-fullPage.png",
+        "fileName": "2026-12-12_www.python.org_fullPage.png"
+      },
+      "file": {
+        "fileName": "2026-12-12_www.python.org_fullPage.png",
+        "mimeType": "image/png",
+        "fileSize": "413 kB"
+      }
+    }
+  ]
+}
