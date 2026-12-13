@@ -1,6 +1,6 @@
 # n8n templates for Brainsower Actors
 
-Eight n8n workflows you import in a minute. Each one calls an Actor of [Brainsower Tools](https://tools.brainsower.com/templates/) on your own Apify account through a plain HTTP Request node, so there is no community node to install and it also works on n8n Cloud. Each workflow was run end to end on n8n 3.5.6; the real output of that run is saved in `test-output.json` next to it.
+Nine n8n workflows you import in a minute. Each one calls an Actor of [Brainsower Tools](https://tools.brainsower.com/templates/) on your own Apify account through a plain HTTP Request node, so there is no community node to install and it also works on n8n Cloud. Each workflow was run end to end on n8n 3.5.6; the real output of that run is saved in `test-output.json` next to it.
 
 | Template | What it does | Actor price (pay per result) | Run it |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Eight n8n workflows you import in a minute. Each one calls an Actor of [Brainsow
 | [New pages on a competitor website to Slack](templates/competitor-new-pages-alert/) | Every morning, reads your competitors' sitemaps and posts one Slack message with the pages published since the last run (blog posts, pricing, integrations, docs…). | $0.001 per new page alert + $0.002 per domain checked | [Actor](https://apify.com/brainsower/competitor-new-pages-alert?fpr=2vk49s) |
 | [Enrich company websites in Google Sheets with their tech stack](templates/tech-stack-detector/) | Reads the websites of a Google Sheet, detects the technologies of each one and writes them back on the same row: all technologies, CMS, ecommerce and analytics. | $0.0015 per website analyzed | [Actor](https://apify.com/brainsower/tech-stack-detector?fpr=2vk49s) |
 | [Daily website screenshots saved to Google Drive](templates/website-screenshot-pdf/) | Every morning, captures the pages you list in a real browser and saves each image or PDF to a Google Drive folder, named with the date and the page. | $0.003 per viewport image, $0.004 per full-page image or PDF | [Actor](https://apify.com/brainsower/website-screenshot-pdf?fpr=2vk49s) |
+| [Extract text from receipts and scanned images to Google Sheets](templates/image-ocr-text-extractor/) | POST image URLs (receipts, invoices, scanned letters) to a webhook: each image is read by OCR and one row per image is appended to a Google Sheet. | $0.002 per image with text | [Actor](https://apify.com/brainsower/image-ocr-text-extractor?fpr=2vk49s) |
 
 ## Use a template
 
